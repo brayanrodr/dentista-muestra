@@ -1,0 +1,1208 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Odontológica Ana Yarza | Maldonado</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Optional: nicer font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    html { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+  </style>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          boxShadow: {
+            soft: "0 10px 25px rgba(2, 6, 23, 0.08)",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50">
+    <nav class="bg-white/85 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+          <!-- Brand -->
+          <a href="#inicio" class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-sky-600 text-white flex items-center justify-center shadow-soft">
+              <i class="fa-solid fa-tooth text-lg"></i>
+            </div>
+            <div class="leading-tight">
+              <div class="font-semibold text-slate-900">Dra. Ana Yarza</div>
+              <div class="text-xs text-slate-600">Clínica Odontológica · Maldonado</div>
+            </div>
+          </a>
+
+          <!-- Desktop links -->
+          <div class="hidden md:flex items-center gap-6">
+            <a href="#servicios" class="text-sm font-medium text-slate-700 hover:text-slate-900">Servicios</a>
+            <a href="#resultados" class="text-sm font-medium text-slate-700 hover:text-slate-900">Resultados</a>
+            <a href="#reseñas" class="text-sm font-medium text-slate-700 hover:text-slate-900">Reseñas</a>
+            <a href="#ubicacion" class="text-sm font-medium text-slate-700 hover:text-slate-900">Ubicación</a>
+          </div>
+
+          <!-- Desktop CTAs -->
+          <div class="hidden md:flex items-center gap-3">
+            <a
+              href="#ubicacion"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-300 text-slate-800 bg-white hover:bg-slate-50 transition"
+              aria-label="Cómo llegar"
+            >
+              <i class="fa-solid fa-route text-sky-700"></i>
+              Cómo llegar
+            </a>
+
+            <a
+              href="#"
+              data-wa-link
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft"
+              aria-label="Agendar turno por WhatsApp"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+              Agendar por WhatsApp
+            </a>
+          </div>
+
+          <!-- Mobile menu button -->
+          <button
+            id="menuBtn"
+            class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl border border-slate-300 bg-white hover:bg-slate-50"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+        <div class="max-w-6xl mx-auto px-4 py-4 space-y-3">
+          <a href="#servicios" class="block text-sm font-medium text-slate-700 hover:text-slate-900" data-close-menu>Servicios</a>
+          <a href="#resultados" class="block text-sm font-medium text-slate-700 hover:text-slate-900" data-close-menu>Resultados</a>
+          <a href="#reseñas" class="block text-sm font-medium text-slate-700 hover:text-slate-900" data-close-menu>Reseñas</a>
+          <a href="#ubicacion" class="block text-sm font-medium text-slate-700 hover:text-slate-900" data-close-menu>Ubicación</a>
+
+          <div class="pt-2 grid grid-cols-1 gap-2">
+            <a
+              href="#ubicacion"
+              class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl border border-slate-300 text-slate-800 bg-white hover:bg-slate-50 transition"
+              data-close-menu
+            >
+              <i class="fa-solid fa-route text-sky-700"></i>
+              Cómo llegar
+            </a>
+
+            <a
+              href="#"
+              data-wa-link
+              class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+              Agendar por WhatsApp
+            </a>
+          </div>
+
+          <div class="text-xs text-slate-600 pt-2">
+            <div class="flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-sky-600"></i>
+              Maldonado, Uruguay
+            </div>
+            <div class="flex items-center gap-2 mt-1">
+              <i class="fa-solid fa-clock text-sky-600"></i>
+              Lun a Vie 09:00–18:00 · Sáb 09:00–13:00 (ejemplo)
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main id="inicio">
+    <section class="relative">
+      <!-- Background image + overlay -->
+      <div
+        class="relative min-h-[85vh] flex items-center"
+        style="
+          background-image:
+            linear-gradient(90deg,
+              rgba(2,6,23,0.88) 0%,
+              rgba(2,6,23,0.70) 55%,
+              rgba(2,6,23,0.35) 100%
+            ),
+            url('assets/consultorio.jpg');
+          background-size: cover;
+          background-position: center;
+        "
+      >
+        <div class="max-w-6xl mx-auto px-4 py-20 w-full">
+          <div class="max-w-2xl">
+            <h1 class="mt-6 text-4xl md:text-5xl font-bold text-white leading-tight">
+              Sonreí con confianza.
+              <span class="text-sky-200">Odontología y ortodoncia</span> en Maldonado.
+            </h1>
+
+            <p class="mt-5 text-lg text-slate-100/90 leading-relaxed">
+              Te acompañamos con un enfoque claro, humano y cuidadoso. Consultá por ortodoncia, limpiezas y tratamientos
+              para recuperar tu sonrisa.
+            </p>
+
+            <!-- CTAs -->
+            <div class="mt-9 flex flex-col sm:flex-row gap-3">
+              <a
+                href="#"
+                data-wa-link
+                class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft text-base font-semibold"
+              >
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                Agendar turno por WhatsApp
+              </a>
+
+              <a
+                href="#ubicacion"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-white/10 text-white border border-white/20 hover:bg-white/15 transition text-base font-semibold"
+              >
+                <i class="fa-solid fa-route text-sky-200"></i>
+                Cómo llegar
+              </a>
+            </div>
+
+            <!-- Scroll cue -->
+            <div class="mt-12">
+              <a
+                href="#servicios"
+                class="inline-flex items-center gap-3 text-white/80 hover:text-white transition"
+                aria-label="Seguir bajando"
+              >
+                <span class="text-sm font-medium tracking-wide">Seguir bajando</span>
+                <i class="fa-solid fa-chevron-down animate-bounce"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+  id="sobre-nosotros"
+  class="relative py-20 border-t border-slate-200
+         bg-gradient-to-b from-white via-sky-50/40 to-white overflow-hidden"
+>
+  <!-- Decoración sutil -->
+  <div class="absolute -top-24 -left-24 w-72 h-72 bg-sky-200/30 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-24 -right-24 w-72 h-72 bg-sky-100/40 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-6xl mx-auto px-4">
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      
+      <!-- Texto -->
+      <div class="order-1">
+        <h2 class="text-4xl font-bold text-slate-900 mb-6">
+          Sobre <span class="text-sky-700">la clínica</span>
+        </h2>
+
+        <p class="text-lg text-slate-600 mb-6 leading-relaxed">
+          Hace más de 25 años, la Dra. Ana Yarza ha dedicado su carrera al cuidado
+          de la salud bucal de las familias de Maldonado. Nuestra clínica cuenta
+          con equipamiento moderno y un enfoque en tratamientos conservadores y
+          personalizados.
+        </p>
+
+        <p class="text-lg text-slate-600 leading-relaxed">
+          Nos enfocamos en dar una atención cercana y profesional. Escuchamos,
+          evaluamos y buscamos siempre el tratamiento más adecuado, cuidando
+          tanto tu salud dental como tu comodidad.
+        </p>
+
+        <!-- Stats (desktop) -->
+        <div class="hidden lg:block mt-10">
+          <div class="flex items-center gap-10">
+            
+            <div class="text-center">
+              <div
+                class="text-4xl font-bold bg-gradient-to-r from-sky-500 to-sky-700
+                       bg-clip-text text-transparent"
+              >
+                +25
+              </div>
+              <div class="text-slate-600 mt-1">Años de experiencia</div>
+            </div>
+
+            <div class="text-center">
+              <div
+                class="text-4xl font-bold bg-gradient-to-r from-sky-500 to-sky-700
+                       bg-clip-text text-transparent"
+              >
+                +2000
+              </div>
+              <div class="text-slate-600 mt-1">Pacientes atendidos</div>
+            </div>
+
+            <div class="text-center">
+              <div
+                class="text-3xl font-bold bg-gradient-to-r from-sky-500 to-sky-700
+                       bg-clip-text text-transparent"
+              >
+                Maldonado
+              </div>
+              <div class="text-slate-600 mt-1">Centro</div>
+            </div>
+
+          </div>
+
+          <div class="mt-10">
+            <a
+              href="#ubicacion"
+              class="inline-flex items-center gap-2 px-6 py-3
+                     rounded-full border border-sky-600 text-sky-700
+                     hover:bg-sky-50 transition font-medium"
+            >
+              <i class="fa-solid fa-location-dot"></i>
+              Ver ubicación
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagen -->
+      <div class="order-2 relative">
+        <img
+          src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1600&auto=format&fit=crop"
+          alt="Clínica Odontológica Dra. Ana Yarza en Maldonado"
+          class="rounded-2xl shadow-2xl w-full relative z-10"
+        />
+
+        <!-- Glow sutil detrás de la imagen -->
+        <div class="absolute inset-0 -z-0 bg-sky-200/20 blur-3xl rounded-3xl"></div>
+      </div>
+
+      <!-- Stats (mobile) -->
+      <div class="order-3 lg:hidden mt-10">
+        <div class="flex items-center justify-between gap-6 text-center">
+          
+          <div>
+            <div
+              class="text-3xl font-bold bg-gradient-to-r from-sky-500 to-sky-700
+                     bg-clip-text text-transparent"
+            >
+              +15
+            </div>
+            <div class="text-slate-600">Años</div>
+          </div>
+
+          <div>
+            <div
+              class="text-3xl font-bold bg-gradient-to-r from-sky-500 to-sky-700
+                     bg-clip-text text-transparent"
+            >
+              +2000
+            </div>
+            <div class="text-slate-600">Pacientes</div>
+          </div>
+
+          <div>
+            <div
+              class="text-2xl font-bold bg-gradient-to-r from-sky-500 to-sky-700
+                     bg-clip-text text-transparent"
+            >
+              Maldonado
+            </div>
+            <div class="text-slate-600">Centro</div>
+          </div>
+
+        </div>
+
+        <div class="mt-8 text-center">
+          <a
+            href="#ubicacion"
+            class="inline-flex items-center gap-2 px-6 py-3
+                   rounded-full border border-sky-600 text-sky-700
+                   hover:bg-sky-50 transition font-medium"
+          >
+            <i class="fa-solid fa-location-dot"></i>
+            Ver ubicación
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Servicios (visual) -->
+    <section id="servicios" class="relative overflow-hidden bg-gradient-to-br from-sky-50 via-white to-white border-t border-slate-200">
+      <div class="absolute -top-24 -right-24 w-72 h-72 bg-sky-200/30 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-sky-100/60 rounded-full blur-3xl"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-20">
+        <div class="text-center max-w-3xl mx-auto">
+
+
+          <h2 class="mt-4 text-3xl md:text-4xl font-bold text-slate-900">
+           Tratamientos y servicios
+          </h2>
+
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            Elegí el servicio que te interesa y escribinos por WhatsApp. Te orientamos y coordinamos turno.
+          </p>
+        </div>
+
+        <div class="mt-12 grid lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <div class="group flex items-start gap-4 p-5 rounded-2xl bg-white/70 backdrop-blur border border-slate-200 hover:bg-white hover:shadow-soft transition">
+              <div class="h-12 w-12 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-teeth"></i>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-slate-900">Ortodoncia</h3>
+                <p class="text-sm text-slate-600">Alineación dental y corrección de mordida.</p>
+              </div>
+            </div>
+
+            <div class="group flex items-start gap-4 p-5 rounded-2xl bg-white/70 backdrop-blur border border-slate-200 hover:bg-white hover:shadow-soft transition">
+              <div class="h-12 w-12 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-tooth"></i>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-slate-900">Limpieza dental</h3>
+                <p class="text-sm text-slate-600">Profilaxis para prevención y salud bucal.</p>
+              </div>
+            </div>
+
+            <div class="group flex items-start gap-4 p-5 rounded-2xl bg-white/70 backdrop-blur border border-slate-200 hover:bg-white hover:shadow-soft transition">
+              <div class="h-12 w-12 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-slate-900">Arreglos y restauraciones</h3>
+                <p class="text-sm text-slate-600">Reparación de caries y piezas dañadas.</p>
+              </div>
+            </div>
+
+            <div class="group flex items-start gap-4 p-5 rounded-2xl bg-white/70 backdrop-blur border border-slate-200 hover:bg-white hover:shadow-soft transition">
+              <div class="h-12 w-12 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-semibold text-lg text-slate-900">Estética dental</h3>
+                <p class="text-sm text-slate-600">Limpiezas, blanqueamiento y otros tratamientos estéticos. </p>
+              </div>
+              
+            </div>
+            <a
+                href="servicios.html"
+                class="group flex items-start gap-4 p-5 rounded-2xl bg-white/70 backdrop-blur border border-slate-200 hover:bg-white hover:shadow-soft transition"
+            >
+                <div class="h-12 w-12 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700 shrink-0">
+                    <i class="fa-solid fa-list-check"></i>
+                </div>
+
+                <div class="flex-1">
+                    <div class="flex items-center justify-between gap-3">
+                        <h3 class="font-semibold text-lg text-slate-900">Ver todos los servicios</h3>
+                        <i class="fa-solid fa-arrow-right text-slate-400 group-hover:text-slate-700 transition"></i>
+                    </div>
+                    <p class="text-sm text-slate-600">
+                        Conocé el listado completo de tratamientos y opciones disponibles.
+                    </p>
+                </div>
+            </a>        
+            <div class="pt-2">
+              <div class="flex flex-col sm:flex-row gap-3">
+                <a
+                  href="#"
+                  data-wa-link
+                  class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-2xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft font-semibold"
+                >
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                  Agendar turno por WhatsApp
+                </a>
+
+                <a
+                  href="#ubicacion"
+                  class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-2xl border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 transition font-semibold"
+                >
+                  <i class="fa-solid fa-route text-sky-700"></i>
+                  Cómo llegar
+                </a>
+              </div>
+
+              <p class="mt-2 text-xs text-slate-500">
+                Respuesta por WhatsApp. Horarios y servicios finales se ajustan con la clínica.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 relative">
+            <div class="relative overflow-hidden rounded-3xl shadow-2xl border border-slate-200 bg-slate-900">
+              <img
+                src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=1600&auto=format&fit=crop"
+                alt="Atención odontológica (imagen de maqueta)"
+                class="w-full h-[620px] md:h-[660px] object-cover opacity-90"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/10 to-transparent"></div>
+
+              <div class="absolute top-6 left-6">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 backdrop-blur border border-white/20 text-white text-sm">
+                  <i class="fa-solid fa-location-dot text-sky-200"></i>
+                  Maldonado · Atención personalizada
+                </div>
+              </div>
+
+              <div class="absolute bottom-6 left-6 right-6">
+                <div class="rounded-2xl bg-white/10 backdrop-blur border border-white/20 p-5">
+                  <div class="flex items-start gap-4">
+                    <div class="h-10 w-10 rounded-xl bg-white/15 border border-white/20 flex items-center justify-center text-white shrink-0">
+                      <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <div>
+                      <div class="text-white font-semibold text-lg">¿Querés que te orientemos?</div>
+                      <div class="text-white/80 text-sm">
+                        Escribinos por WhatsApp y te ayudamos a elegir el tratamiento adecuado.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hidden md:block absolute -top-6 -right-6 w-64">
+              <div class="rounded-2xl bg-white border border-slate-200 shadow-soft p-4">
+                <div class="flex items-center gap-3">
+                  <div class="h-10 w-10 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700">
+                    <i class="fa-solid fa-shield-heart"></i>
+                  </div>
+                  <div>
+                    <div class="font-semibold text-slate-900">Confianza y claridad</div>
+                    <div class="text-xs text-slate-600">Explicación simple · Trato cercano</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultados (Antes / Después) -->
+    <section id="resultados" class="relative overflow-hidden bg-white border-t border-slate-200">
+      <div class="absolute -top-24 -right-24 w-72 h-72 bg-sky-200/30 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-sky-100/60 rounded-full blur-3xl"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 py-16 md:py-20">
+        <div class="text-center max-w-3xl mx-auto">
+          <h2 class="mt-4 text-3xl md:text-4xl font-bold text-slate-900">
+            Antes y después que se nota
+          </h2>
+
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            Resultados reales de algunos de nuestros pacientes. Deslizá el comparador para ver el cambio.
+            
+          </p>
+        </div>
+
+        <div class="mt-6 sm:mt-12 grid lg:grid-cols-12 gap-10 items-start">
+          <!-- Izquierda: comparador (más ancho) -->
+          <div class="lg:col-span-8">
+            <div class="relative overflow-hidden rounded-3xl shadow-2xl border border-slate-200 bg-slate-900">
+              <!-- Slides container -->
+             <div id="smileSlides" class="relative w-full h-[600px] md:h-[520px]"></div>
+
+
+              <!-- TOP BAR -->
+             <div class="absolute top-6 left-6 right-6 flex items-center justify-between gap-3 pointer-events-none">
+  <div class="inline-flex items-center gap-2 px-3 py-2 rounded-2xl
+              bg-slate-900/45 backdrop-blur border border-white/15
+              text-white text-sm shadow-lg shadow-slate-950/20">
+    <i class="fa-solid fa-layer-group text-sky-200"></i>
+    <span class="font-semibold">
+      <span id="smileCounterTop">1</span>/<span id="smileTotalTop">1</span>
+    </span>
+  </div>
+
+  <div class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-2xl
+              bg-slate-900/45 backdrop-blur border border-white/15
+              text-white text-sm shadow-lg shadow-slate-950/20">
+    <i class="fa-solid fa-tooth text-sky-200"></i>
+    <span id="smileOverlayTitle" class="font-semibold">Ortodoncia</span>
+  </div>
+</div>
+
+              <!-- Controles (solo flechas + dots, sin “barra” tipo player) -->
+              <div class="absolute bottom-6 left-6 right-6 flex items-center justify-between">
+                <button
+                  type="button"
+                  id="smilePrev"
+                  class="h-11 w-11 rounded-xl bg-black/35 hover:bg-black/45 backdrop-blur border border-white/20 text-white transition"
+                  aria-label="Anterior"
+                >
+                  <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div id="smileDots" class="flex items-center gap-2"></div>
+
+                <button
+                  type="button"
+                  id="smileNext"
+                  class="h-11 w-11 rounded-xl bg-black/35 hover:bg-black/45 backdrop-blur border border-white/20 text-white transition"
+                  aria-label="Siguiente"
+                >
+                  <i class="fa-solid fa-chevron-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Derecha: info del caso -->
+          <div class="lg:col-span-4">
+            <div class="rounded-3xl bg-white border border-slate-200 shadow-soft p-4 sm:p-6">
+              <div class="flex items-start gap-4">
+                <div class="h-12 w-12 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700 shrink-0">
+                  <i id="smileIcon" class="fa-solid fa-teeth"></i>
+                </div>
+
+                <div class="flex-1">
+                  <h3 id="smileTitle" class="text-xl font-bold text-slate-900">Ortodoncia</h3>
+                  <p id="smileSubtitle" class="mt-1 text-sm text-slate-600">Alineación y corrección de mordida</p>
+                </div>
+              </div>
+
+              <div class="mt-5">
+                <p id="smileDescription" class="text-slate-700 leading-relaxed">
+                  Descripción del tratamiento.
+                </p>
+              </div>
+
+              <div class="mt-5 hidden sm:flex flex-wrap gap-2" id="smileTags"></div>
+
+              <div class="mt-6 pt-6 border-t border-slate-200">
+                <div class="flex flex-col gap-3">
+                  <a
+                    href="#"
+                    data-wa-link
+                    class="inline-flex items-center justify-center gap-2 w-full px-5 py-2.5 sm:px-6 sm:py-3 rounded-2xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft font-semibold"
+                  >
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    Consultar este tratamiento
+                  </a>
+
+                  <a
+                    href="#ubicacion"
+                    class="inline-flex items-center justify-center gap-2 w-full px-5 py-2.5 sm:px-6 sm:py-3 rounded-2xl border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 transition font-semibold"
+                  >
+                    <i class="fa-solid fa-route text-sky-700"></i>
+                    Cómo llegar
+                  </a>
+                </div>
+
+                <p class="mt-2 hidden sm:inline-flex text-xs text-slate-500">
+                  Te orientamos por WhatsApp y coordinamos turno. Horarios y servicios finales se ajustan con la clínica.
+                </p>
+              </div>
+            </div>
+
+
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+<!-- Reseñas -->
+<section id="reseñas" class="relative overflow-hidden border-t border-slate-200 bg-slate-50">
+  <!-- decorativos sutiles -->
+  <div class="absolute -top-24 -right-24 w-72 h-72 bg-sky-200/30 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-sky-100/50 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <!-- Header -->
+    <div class="text-center max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-sky-100 text-sky-700 text-sm">
+        <i class="fa-solid fa-star"></i>
+        Reseñas
+      </div>
+
+      <h2 class="mt-4 text-3xl md:text-4xl font-bold text-slate-900">
+        Opiniones de pacientes
+      </h2>
+
+      <p class="mt-3 text-slate-600 leading-relaxed">
+        Comentarios de ejemplo para visualizar la sección. Luego se reemplazan por reseñas reales.
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <!-- Review 1 -->
+      <article class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-1 text-sky-600">
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <span class="text-xs text-slate-500">Ortodoncia</span>
+        </div>
+
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          “Me explicaron todo con calma y me dieron un plan claro. Los controles fueron rápidos y prolijos.
+          Me sentí muy acompañado en todo el proceso.”
+        </p>
+
+        <div class="mt-6 flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-semibold text-slate-900">Camila H.</div>
+            <div class="text-xs text-slate-500">Maldonado </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 2 -->
+      <article class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-1 text-sky-600">
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <span class="text-xs text-slate-500">Limpieza</span>
+        </div>
+
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          “Excelente atención. La limpieza fue cuidadosa y me dieron recomendaciones simples para mantener
+          la higiene. Se nota la dedicación.”
+        </p>
+
+        <div class="mt-6 flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-semibold text-slate-900">Martín S.</div>
+            <div class="text-xs text-slate-500">Maldonado </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 3 -->
+      <article class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-1 text-sky-600">
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <span class="text-xs text-slate-500">Restauración</span>
+        </div>
+
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          “Llegué con dolor y me resolvieron rápido. Muy buena mano y cero drama.
+          Además, me explicaron opciones y costos con transparencia.”
+        </p>
+
+        <div class="mt-6 flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-semibold text-slate-900">Sofía L.</div>
+            <div class="text-xs text-slate-500">Maldonado </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 4 -->
+      <article class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-1 text-sky-600">
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <span class="text-xs text-slate-500">Consulta</span>
+        </div>
+
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          “Me atendieron puntual, el consultorio impecable, y el diagnóstico fue súper claro.
+          Me fui con tranquilidad y un plan de pasos.”
+        </p>
+
+        <div class="mt-6 flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-semibold text-slate-900">Nicolás P.</div>
+            <div class="text-xs text-slate-500">Maldonado</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 5 -->
+      <article class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-1 text-sky-600">
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <span class="text-xs text-slate-500">Estética</span>
+        </div>
+
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          “Quería mejorar la sonrisa sin exagerar y me asesoraron perfecto. El resultado quedó natural.
+          Se nota el criterio profesional.”
+        </p>
+
+        <div class="mt-6 flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-semibold text-slate-900">Valentina M.</div>
+            <div class="text-xs text-slate-500">Maldonado </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Review 6 -->
+      <article class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-1 text-sky-600">
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+            <i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <span class="text-xs text-slate-500">Atención</span>
+        </div>
+
+        <p class="mt-4 text-slate-700 leading-relaxed">
+          “Muy buen trato y paciencia. Me dieron alternativas y me ayudaron a decidir.
+          La clínica se siente moderna y cuidada.”
+        </p>
+
+        <div class="mt-6 flex items-center gap-3">
+          <div class="h-10 w-10 rounded-2xl bg-sky-50 border border-sky-100 flex items-center justify-center text-sky-700">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="font-semibold text-slate-900">Lucía G.</div>
+            <div class="text-xs text-slate-500">Maldonado </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Footer CTA -->
+    <div class="mt-10 text-center">
+      <a
+        href="#"
+        data-wa-link
+        class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft font-semibold"
+      >
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        Consultar por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+<!-- Ubicación + Info práctica -->
+<section id="ubicacion" class="relative overflow-hidden bg-white border-t border-slate-200">
+  <!-- decorativos sutiles -->
+  <div class="absolute -top-24 -right-24 w-72 h-72 bg-sky-200/25 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-sky-100/50 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <!-- Header -->
+    <div class="text-center max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-sky-100 text-sky-700 text-sm">
+        <i class="fa-solid fa-location-dot"></i>
+        Ubicación e información
+      </div>
+
+      <h2 class="mt-4 text-3xl md:text-4xl font-bold text-slate-900">
+        Cómo llegar y coordinar tu turno
+      </h2>
+
+      <p class="mt-3 text-slate-600 leading-relaxed">
+        Nuestra clínica está ubicada en Maldonado. Acá te dejamos toda la info práctica para que
+        nos encuentres y nos contactes fácilmente.
+    </p>
+    </div>
+
+    <div class="mt-12 grid lg:grid-cols-12 gap-8 items-start">
+      <!-- Mapa -->
+      <div class="lg:col-span-7">
+        <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-slate-100">
+          <!-- Reemplazá el src por el embed real de Google Maps -->
+          <iframe
+            title="Mapa - Clínica Odontológica Dra. Ana Yarza"
+            src="https://www.google.com/maps?q=Maldonado,+Uruguay&output=embed"
+            class="w-full h-[380px] md:h-[430px]"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <div class="mt-4 flex flex-col sm:flex-row gap-3">
+          <a
+            href="https://www.google.com/maps?q=Maldonado,+Uruguay"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-2xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft font-semibold"
+          >
+            <i class="fa-solid fa-route"></i>
+            Abrir en Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- Info práctica -->
+      <div class="lg:col-span-5">
+        <div class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+          <div class="flex items-start gap-4">
+
+          </div>
+
+          <div class="mt-6 space-y-4">
+            <!-- Dirección -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="font-semibold text-slate-900">Dirección</div>
+                <div class="text-slate-600">
+                  Maldonado, Uruguay 
+                </div>
+              </div>
+            </div>
+
+            <!-- Horarios -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="w-full">
+                <div class="font-semibold text-slate-900">Horarios</div>
+                <div class="mt-1 text-slate-600 text-sm grid grid-cols-1 gap-1">
+                  <div class="flex items-center justify-between gap-3">
+                    <span>Lunes a Viernes</span><span class="text-slate-700 font-medium">09:00 – 18:00</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-3">
+                    <span>Sábados</span><span class="text-slate-700 font-medium">09:00 – 13:00</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-3">
+                    <span>Domingos</span><span class="text-slate-500">Cerrado</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Teléfono -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="w-full">
+                <div class="font-semibold text-slate-900">Teléfono</div>
+                <a
+                  href="tel:+59890000000"
+                  class="text-slate-700 hover:text-slate-900   "
+                >
+                  +598 90 000 000 
+                </a>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="w-full">
+                <div class="font-semibold text-slate-900">Email</div>
+                <a
+                  href="mailto:clinica.ana.yarza@gmail.com"
+                  class="text-slate-700 hover:text-slate-900 "
+                >
+                  clinica.ana.yarza@gmail.com 
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+<div class="mt-6 pt-6 border-t border-slate-200 flex justify-center">
+  <a
+    href="#"
+    data-wa-link
+    class="inline-flex items-center justify-center gap-2 w-full max-w-xs px-5 py-2.5 rounded-2xl border border-sky-300 bg-white text-sky-700 hover:bg-slate-50 transition hover:border-sky-400 font-semibold"
+  >
+    <i class="fa-brands fa-whatsapp text-lg shrink-0"></i>
+    <span class="whitespace-nowrap">Agendar por WhatsApp</span>
+  </a>
+</div>
+
+
+          <p class="mt-3 text-xs text-slate-500">
+            Respuesta por WhatsApp. Horarios y servicios finales se ajustan con la clínica.
+        </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <!-- JS (menu + WhatsApp link) -->
+  <script>
+    // 1) WhatsApp link builder (editar aquí para versión final)
+    const WHATSAPP_NUMBER = "5989XXXXXXX"; // Ej: 59891234567 (sin +, sin espacios)
+    const DEFAULT_MESSAGE = "Hola Dra. Ana Yarza, quisiera agendar un turno. ¿Tienen disponibilidad esta semana?";
+
+    function buildWhatsAppLink(number, message) {
+      const encoded = encodeURIComponent(message);
+      return `https://wa.me/${number}?text=${encoded}`;
+    }
+
+    document.querySelectorAll("[data-wa-link]").forEach(a => {
+      a.setAttribute("href", buildWhatsAppLink(WHATSAPP_NUMBER, DEFAULT_MESSAGE));
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener noreferrer");
+    });
+
+    // 2) Mobile menu toggle
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn?.addEventListener("click", () => {
+      const isHidden = mobileMenu.classList.contains("hidden");
+      mobileMenu.classList.toggle("hidden");
+      menuBtn.setAttribute("aria-expanded", String(isHidden));
+    });
+
+    // 3) Close menu when navigating
+    document.querySelectorAll("[data-close-menu]").forEach(link => {
+      link.addEventListener("click", () => {
+        if (!mobileMenu.classList.contains("hidden")) {
+          mobileMenu.classList.add("hidden");
+          menuBtn.setAttribute("aria-expanded", "false");
+        }
+      });
+    });
+  </script>
+
+  <script>
+let casesData = [];
+let smileIndex = 0;
+
+async function loadCases() {
+  const res = await fetch("assets/antes_despues.json", { cache: "no-store" });
+  if (!res.ok) throw new Error("No se pudieron cargar las imagenes");
+  casesData = await res.json();
+}
+
+document.addEventListener("DOMContentLoaded", async () => {
+  try {
+    await loadCases();
+
+    smileRenderSlides();
+    smileUpdateInfo(0);
+
+    document.getElementById("smileNext")?.addEventListener("click", smileNext);
+    document.getElementById("smilePrev")?.addEventListener("click", smilePrev);
+  } catch (e) {
+    console.error(e);
+    const slidesEl = document.getElementById("smileSlides");
+    if (slidesEl) {
+      slidesEl.innerHTML = `
+        <div class="p-6 text-center text-white">
+          Error cargando las imagenes...
+        </div>`;
+    }
+  }
+});
+
+
+    function smileRenderSlides() {
+      const slidesEl = document.getElementById("smileSlides");
+      const dotsEl = document.getElementById("smileDots");
+      if (!slidesEl || !dotsEl) return;
+
+      // totals (top bar)
+      const totalTop = document.getElementById("smileTotalTop");
+      if (totalTop) totalTop.textContent = String(casesData.length);
+
+      slidesEl.innerHTML = casesData
+        .map((c, idx) => {
+          const isActive = idx === 0;
+          return `
+  <div
+    class="smile-slide absolute inset-0 transition-opacity duration-500 ${isActive ? "opacity-100" : "opacity-0"}"
+    data-smile-slide="${idx}"
+    aria-hidden="${isActive ? "false" : "true"}"
+  >
+    <!-- Layout: Antes (izq) / Después (der) -->
+    <div class="absolute inset-0 p-0 sm:p-1">
+      <div class="h-full rounded-2xl overflow-hidden border border-white/15 bg-slate-950/20">
+        <div class="grid h-full grid-rows-2 md:grid-rows-1 md:grid-cols-2">
+          <!-- Antes -->
+          <div class="relative bg-slate-950/25">
+            <img
+              src="${c.beforeImg}"
+              alt="Antes (maqueta) - ${c.title}"
+              class="w-full h-full object-cover object-center"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Después -->
+          <div class="relative bg-slate-950/25 border-t border-white/10 md:border-t-0 md:border-l">
+            <img
+              src="${c.afterImg}"
+              alt="Después (maqueta) - ${c.title}"
+              class="w-full h-full object-cover object-center"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Overlay sutil para mantener estética -->
+    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/55 via-slate-950/10 to-transparent pointer-events-none"></div>
+  </div>
+`;
+        })
+        .join("");
+
+      dotsEl.innerHTML = casesData
+        .map((_, idx) => {
+          const active = idx === 0;
+          return `
+            <button
+              type="button"
+              class="h-2.5 w-2.5 rounded-full transition ${active ? "bg-white" : "bg-white/35 hover:bg-white/60"}"
+              aria-label="Ir al caso ${idx + 1}"
+              data-smile-dot="${idx}"
+            ></button>
+          `;
+        })
+        .join("");
+
+      // Dots click
+      dotsEl.querySelectorAll("[data-smile-dot]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-smile-dot"));
+          smileGoTo(idx);
+        });
+      });
+    }
+
+    function smileUpdateInfo(idx) {
+      const c = casesData[idx];
+
+      // Right panel
+      const icon = document.getElementById("smileIcon");
+      const title = document.getElementById("smileTitle");
+      const subtitle = document.getElementById("smileSubtitle");
+      const desc = document.getElementById("smileDescription");
+      const tags = document.getElementById("smileTags");
+
+      if (icon) icon.className = c.iconClass;
+      if (title) title.textContent = c.title;
+      if (subtitle) subtitle.textContent = c.subtitle;
+      if (desc) desc.textContent = c.description;
+
+      if (tags) {
+        tags.innerHTML = (c.tags || [])
+          .map(
+            (t) =>
+              `<span class="px-3 py-1 rounded-full text-xs bg-slate-50 border border-slate-200 text-slate-700">${t}</span>`
+          )
+          .join("");
+      }
+
+      // Top bar info
+      const counterTop = document.getElementById("smileCounterTop");
+      const overlayTitle = document.getElementById("smileOverlayTitle");
+      if (counterTop) counterTop.textContent = String(idx + 1);
+      if (overlayTitle) overlayTitle.textContent = c.title;
+
+      // Slides visibility
+      document.querySelectorAll(".smile-slide").forEach((el) => {
+        const s = Number(el.getAttribute("data-smile-slide"));
+        const active = s === idx;
+        el.classList.toggle("opacity-100", active);
+        el.classList.toggle("opacity-0", !active);
+        el.setAttribute("aria-hidden", active ? "false" : "true");
+      });
+
+      // Dots state
+      document.querySelectorAll("[data-smile-dot]").forEach((dot) => {
+        const d = Number(dot.getAttribute("data-smile-dot"));
+        const active = d === idx;
+        dot.classList.toggle("bg-white", active);
+        dot.classList.toggle("bg-white/35", !active);
+      });
+    }
+
+    function smileGoTo(idx) {
+      smileIndex = (idx + casesData.length) % casesData.length;
+      smileUpdateInfo(smileIndex);
+    }
+
+    function smileNext() { smileGoTo(smileIndex + 1); }
+    function smilePrev() { smileGoTo(smileIndex - 1); }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      smileRenderSlides();
+      smileUpdateInfo(0);
+
+      document.getElementById("smileNext")?.addEventListener("click", smileNext);
+      document.getElementById("smilePrev")?.addEventListener("click", smilePrev);
+    });
+  </script>
+
+</body>
+</html>

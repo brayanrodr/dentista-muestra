@@ -1,0 +1,29 @@
+[
+  {
+    "iconClass": "fa-solid fa-tooth",
+    "title": "Restauración (arreglo)",
+    "subtitle": "Reconstrucción estética y funcional",
+    "description": "Ejemplo de restauración para recuperar forma y color. Se prioriza un enfoque conservador y estético.",
+    "tags": ["Diagnóstico", "Conservador", "Estético"],
+    "beforeImg": "assets/antes_despues/dientes_podridos_before.png",
+    "afterImg": "assets/antes_despues/dientes_podridos_after.png"
+  },
+  {
+    "iconClass": "fa-solid fa-wand-magic-sparkles",
+    "title": "Estética dental",
+    "subtitle": "Mejora de la sonrisa",
+    "description": "Ejemplo de mejora estética con opciones como blanqueamiento o ajustes menores. Se evalúa el caso y se recomienda el tratamiento adecuado.",
+    "tags": ["Asesoramiento", "Blanqueamiento", "Cuidado"],
+    "beforeImg": "assets/antes_despues/cleaning before.png",
+    "afterImg": "assets/antes_despues/cleaning after.png"
+  },
+  {
+    "iconClass": "fa-solid fa-teeth",
+    "title": "Ortodoncia",
+    "subtitle": "Alineación y corrección de mordida",
+    "description": "Ejemplo de caso de ortodoncia con mejora progresiva en la alineación dental. Se define un plan y controles periódicos.",
+    "tags": ["Evaluación", "Plan", "Controles"],
+    "beforeImg": "assets/antes_despues/brackets before.png",
+    "afterImg": "assets/antes_despues/brackets after.png"
+  }
+]
