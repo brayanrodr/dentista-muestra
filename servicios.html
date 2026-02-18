@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios | Dra. Ana Yarza · Clínica Odontológica</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    html { font-family: Inter, system-ui, sans-serif; scroll-behavior: smooth; }
+
+    /* Scroll-reveal */
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity .5s ease, transform .5s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Card hover */
+    .scard { transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease; }
+    .scard:hover { box-shadow: 0 16px 40px rgba(2,6,23,0.10); transform: translateY(-3px); }
+
+    /* Category anchor pill in hero */
+    .cat-pill { transition: background .15s, color .15s, border-color .15s; }
+    .cat-pill:hover { background: #0284c7; color: white; border-color: #0284c7; }
+  </style>
+
+  <script>tailwind.config = { theme: { extend: { boxShadow: { soft: "0 8px 24px rgba(2,6,23,0.08)" } } } }</script>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+  <!-- ──────────────────────────────────────────────────────────
+       NAVBAR
+  ────────────────────────────────────────────────────────── -->
+  <header class="sticky top-0 z-50">
+    <nav class="bg-white/90 backdrop-blur border-b border-slate-200">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+
+          <a href="index.html" class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-xl bg-sky-600 text-white flex items-center justify-center shadow-soft">
+              <i class="fa-solid fa-tooth text-lg"></i>
+            </div>
+            <div class="leading-tight">
+              <div class="font-semibold text-slate-900">Dra. Ana Yarza</div>
+              <div class="text-xs text-slate-500">Clínica Odontológica · Maldonado</div>
+            </div>
+          </a>
+
+          <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+            <a href="index.html" class="hover:text-slate-900 transition">Inicio</a>
+            <a href="index.html#resultados" class="hover:text-slate-900 transition">Resultados</a>
+            <a href="index.html#reseñas" class="hover:text-slate-900 transition">Reseñas</a>
+            <a href="index.html#ubicacion" class="hover:text-slate-900 transition">Ubicación</a>
+          </div>
+
+          <div class="hidden md:flex items-center gap-3">
+            <a href="index.html#ubicacion" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 text-slate-700 bg-white hover:bg-slate-50 transition text-sm">
+              <i class="fa-solid fa-route text-sky-600 text-xs"></i> Cómo llegar
+            </a>
+            <a href="#" data-wa-link class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-600 text-white hover:bg-sky-700 transition text-sm font-semibold shadow-soft">
+              <i class="fa-brands fa-whatsapp"></i> Agendar turno
+            </a>
+          </div>
+
+          <button id="menuBtn" class="md:hidden h-10 w-10 rounded-xl border border-slate-200 bg-white flex items-center justify-center">
+            <i class="fa-solid fa-bars text-sm"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white px-4 py-4 space-y-3 text-sm font-medium text-slate-700">
+        <a href="index.html" class="block">Inicio</a>
+        <a href="index.html#resultados" class="block">Resultados</a>
+        <a href="index.html#reseñas" class="block">Reseñas</a>
+        <a href="index.html#ubicacion" class="block">Ubicación</a>
+        <a href="#" data-wa-link class="flex items-center justify-center gap-2 mt-2 px-4 py-2.5 rounded-xl bg-sky-600 text-white font-semibold">
+          <i class="fa-brands fa-whatsapp"></i> Agendar por WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+
+ 
+  <!-- ──────────────────────────────────────────────────────────
+       SERVICIOS — todas las categorías visibles
+  ────────────────────────────────────────────────────────── -->
+  <main class="max-w-6xl mx-auto px-4 py-10 space-y-16">
+
+    <h1 class="fade-in text-3xl md:text-4xl font-bold text-slate-900 text-center">
+      Nuestros Servicios
+    </h1>
+ <!-- ── 3. ORTODONCIA ─────────────────────────────────────── -->
+    <section id="ortodoncia" class="reveal">
+      <div class="flex items-center gap-4 mb-8">
+        <div class="h-11 w-11 rounded-2xl bg-violet-100 text-violet-600 flex items-center justify-center text-lg shrink-0">
+          <i class="fa-solid fa-teeth-open"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Ortodoncia y Ortopedia</h2>
+          <p class="text-sm text-slate-500">Especialidad en desarrollo y corrección de la oclusión desde la infancia.</p>
+        </div>
+        <div class="hidden sm:block flex-1 h-px bg-slate-200 ml-2"></div>
+      </div>
+
+      <!-- Highlight card — especialidad principal -->
+      <div class="scard bg-gradient-to-br from-violet-50 to-white rounded-2xl border border-violet-200 shadow-soft p-6 mb-5">
+        <div class="flex flex-col sm:flex-row sm:items-start gap-5">
+          <div class="h-12 w-12 rounded-2xl bg-violet-100 text-violet-600 flex items-center justify-center text-xl shrink-0">
+            <i class="fa-solid fa-child"></i>
+          </div>
+          <div class="flex-1">
+            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-violet-100 text-violet-700 text-xs font-semibold mb-2">
+              <i class="fa-solid fa-award text-xs"></i> Especialidad destacada
+            </div>
+            <h3 class="font-bold text-slate-900 text-base mb-1.5">Odontopediatría</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Atención especializada para niños. Acompañamos el desarrollo de la dentición primaria, fomentamos buenos hábitos desde chicos y prevenimos problemas antes de que aparezcan.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-violet-50 text-violet-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-teeth"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Ortodoncia</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Corrección de la posición dental en niños, adolescentes y adultos. Brackets y aparatología fija o removible adaptada a cada caso.</p>
+          </div>
+        </div>
+
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-violet-50 text-violet-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-bone"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Ortopedia de los Maxilares</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Tratamiento temprano para guiar el crecimiento óseo maxilar y prevenir problemas más complejos en la adultez.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ── 1. PREVENTIVOS ───────────────────────────────────── -->
+    <section id="preventivos" class="reveal">
+        
+      <!-- Category header -->
+      <div class="flex items-center gap-4 mb-8">
+        <div class="h-11 w-11 rounded-2xl bg-green-100 text-green-600 flex items-center justify-center text-lg shrink-0">
+          <i class="fa-solid fa-shield-heart"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Preventivos</h2>
+          <p class="text-sm text-slate-500">Cuidamos tu salud antes de que aparezcan los problemas.</p>
+        </div>
+        <div class="hidden sm:block flex-1 h-px bg-slate-200 ml-2"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <!-- Card -->
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-green-50 text-green-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-book-open-reader"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Educación para la Salud Bucal</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Técnicas de higiene y hábitos para prevenir caries y enfermedad periodontal desde temprana edad.</p>
+          </div>
+        </div>
+
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-green-50 text-green-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Control y Revisión Periódica</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Consultas de rutina para detectar a tiempo cualquier problema y mantener la salud bucal en óptimas condiciones.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 2. ESTÉTICOS ──────────────────────────────────────── -->
+    <section id="esteticos" class="reveal">
+      <div class="flex items-center gap-4 mb-8">
+        <div class="h-11 w-11 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center text-lg shrink-0">
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Estéticos Dentales</h2>
+          <p class="text-sm text-slate-500">Mejorá la apariencia de tu sonrisa con procedimientos seguros y efectivos.</p>
+        </div>
+        <div class="hidden sm:block flex-1 h-px bg-slate-200 ml-2"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-sky-50 text-sky-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-spray-can-sparkles"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Limpieza Bucal Profesional</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Eliminación de sarro, blanqueamiento, entre otros. Una boca más sana y una sonrisa más luminosa.</p>
+          </div>
+        </div>
+
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-sky-50 text-sky-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-regular fa-sun"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Blanqueamiento Dental</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Tratamiento profesional para aclarar el tono de tus dientes de forma segura.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <!-- ── 4. RESTAURACIONES ─────────────────────────────────── -->
+    <section id="restauraciones" class="reveal">
+      <div class="flex items-center gap-4 mb-8">
+        <div class="h-11 w-11 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-lg shrink-0">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Restauraciones y Cirugía</h2>
+          <p class="text-sm text-slate-500">Recuperamos la función y la estética con los mejores materiales.</p>
+        </div>
+        <div class="hidden sm:block flex-1 h-px bg-slate-200 ml-2"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-toolbox"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Restauraciones y Sellantes</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Reparación de piezas con materiales de excelente calidad. Sellantes preventivos en fosas y fisuras para proteger contra caries.</p>
+          </div>
+        </div>
+
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-amber-50 text-amber-500 flex items-center justify-center shrink-0 mt-0.5">
+<i class="fa-solid fa-syringe"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Cirugía Oral Menor</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Extracciones y procedimientos quirúrgicos menores, priorizando tu comodidad y una recuperación rápida.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 5. PRÓTESIS ───────────────────────────────────────── -->
+    <section id="protesis" class="reveal">
+      <div class="flex items-center gap-4 mb-8">
+        <div class="h-11 w-11 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center text-lg shrink-0">
+          <i class="fa-solid fa-layer-group"></i>
+        </div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900">Prótesis Dentales</h2>
+          <p class="text-sm text-slate-500">Rehabilitación para devolverte la función y la estética de tu sonrisa.</p>
+        </div>
+        <div class="hidden sm:block flex-1 h-px bg-slate-200 ml-2"></div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-rose-50 text-rose-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-teeth"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Prótesis Completa</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Rehabilitación total, recuperá la función masticatoria y la confianza en tu sonrisa con prótesis a medida.</p>
+          </div>
+        </div>
+
+        <div class="scard bg-white rounded-2xl border border-slate-200 shadow-soft p-6 flex gap-4">
+          <div class="h-10 w-10 rounded-xl bg-rose-50 text-rose-500 flex items-center justify-center shrink-0 mt-0.5">
+            <i class="fa-solid fa-circle-half-stroke"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-slate-900 mb-1">Prótesis con Cromos</h3>
+            <p class="text-sm text-slate-500 leading-relaxed">Prótesis parcial removible con base de cromo. Mayor resistencia y adaptación para reemplazar piezas faltantes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+<!-- Ubicación + Info práctica -->
+<section id="ubicacion" class="relative overflow-hidden bg-white border-t border-slate-200">
+  <!-- decorativos sutiles -->
+  <div class="absolute -top-24 -right-24 w-72 h-72 bg-sky-200/25 rounded-full blur-3xl"></div>
+  <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-sky-100/50 rounded-full blur-3xl"></div>
+
+  <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-20">
+    <!-- Header -->
+    <div class="fade-in text-center max-w-3xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-sky-100 text-sky-700 text-sm">
+        <i class="fa-solid fa-location-dot"></i>
+        Ubicación e información
+      </div>
+
+      <h2 class="mt-4 text-3xl md:text-4xl font-bold text-slate-900">
+        Cómo llegar y coordinar tu turno
+      </h2>
+
+      <p class="mt-3 text-slate-600 leading-relaxed">
+        Nuestra clínica está ubicada en Maldonado. Acá te dejamos toda la info práctica para que
+        nos encuentres y nos contactes fácilmente.
+    </p>
+    </div>
+
+    <div class="mt-12 grid lg:grid-cols-12 gap-8 items-start">
+      <!-- Mapa -->
+      <div class="lg:col-span-7 fade-left">
+        <div class="rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-slate-100">
+          <!-- Reemplazá el src por el embed real de Google Maps -->
+          <iframe
+            title="Mapa - Clínica Odontológica Dra. Ana Yarza"
+            src="https://www.google.com/maps?q=Maldonado,+Uruguay&output=embed"
+            class="w-full h-[380px] md:h-[430px]"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <div class="mt-4 flex flex-col sm:flex-row gap-3">
+          <a
+            href="https://www.google.com/maps?q=Maldonado,+Uruguay"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 rounded-2xl bg-sky-600 text-white hover:bg-sky-700 transition shadow-soft font-semibold"
+          >
+            <i class="fa-solid fa-route"></i>
+            Abrir en Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- Info práctica -->
+      <div class="lg:col-span-5 fade-right">
+        <div class="rounded-3xl bg-white border border-slate-200 shadow-soft p-6">
+          <div class="flex items-start gap-4">
+
+          </div>
+
+          <div class="mt-6 space-y-4">
+            <!-- Dirección -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="font-semibold text-slate-900">Dirección</div>
+                <div class="text-slate-600">
+                  Maldonado, Uruguay 
+                </div>
+              </div>
+            </div>
+
+            <!-- Horarios -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="w-full">
+                <div class="font-semibold text-slate-900">Horarios</div>
+                <div class="mt-1 text-slate-600 text-sm grid grid-cols-1 gap-1">
+                  <div class="flex items-center justify-between gap-3">
+                    <span>Lunes a Viernes</span><span class="text-slate-700 font-medium">09:00 – 19:30</span>
+                  </div>
+                  <div class="flex items-center justify-between gap-3">
+                    <span>Sabados y Domingos</span> <span class="text-slate-500">Solo urgencias</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Teléfono -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="w-full">
+                <div class="font-semibold text-slate-900">Teléfonos</div>
+                <a
+                  href="tel:+59899124643"
+                  class="text-slate-700 hover:text-slate-900   "
+                >
+                  099 124 643
+                </a>
+                    <br>
+                <a
+                  href="tel:+59899008855"
+                  class="text-slate-700 hover:text-slate-900   "
+                >
+                  099 008 855
+                </a>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="flex items-start gap-3">
+              <div class="h-10 w-10 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center text-sky-700 shrink-0">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="w-full">
+                <div class="font-semibold text-slate-900">Email</div>
+                <a
+                  href="mailto:clinica.ana.yarza@gmail.com"
+                  class="text-slate-700 hover:text-slate-900 "
+                >
+                  martinezyarza@gmail.com
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+<div class="mt-6 pt-6 border-t border-slate-200 flex justify-center">
+  <a
+    href="#"
+    data-wa-link
+    class="inline-flex items-center justify-center gap-2 w-full max-w-xs px-5 py-2.5 rounded-2xl border border-sky-300 bg-white text-sky-700 hover:bg-slate-50 transition hover:border-sky-400 font-semibold"
+  >
+    <i class="fa-brands fa-whatsapp text-lg shrink-0"></i>
+    <span class="whitespace-nowrap">Agendar por WhatsApp</span>
+  </a>
+</div>
+
+
+          <p class="mt-3 text-xs text-slate-500">
+            Respuesta por WhatsApp. Horarios y servicios finales se ajustan con la clínica.
+        </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- ──────────────────────────────────────────────────────────
+       JS
+  ────────────────────────────────────────────────────────── -->
+  <script>
+    // WhatsApp
+    const WA  = "59899124643";
+    const MSG = "Hola, quisiera consultar sobre un tratamiento. ¿Podrían asesorarme?";
+    document.querySelectorAll("[data-wa-link]").forEach(a => {
+      a.href   = `https://wa.me/${WA}?text=${encodeURIComponent(MSG)}`;
+      a.target = "_blank";
+      a.rel    = "noopener noreferrer";
+    });
+
+    // Mobile menu
+    document.getElementById("menuBtn")?.addEventListener("click", () => {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("visible"); });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
