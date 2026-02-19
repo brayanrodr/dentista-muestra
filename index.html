@@ -728,7 +728,7 @@
           <div class="lg:col-span-8 ">
             <div class="fade-left relative overflow-hidden rounded-3xl shadow-2xl border border-slate-200 bg-slate-900">
               <!-- Slides container -->
-             <div id="smileSlides" class="relative w-full h-[600px] md:h-[380px]"></div>
+             <div id="smileSlides" class="relative w-full h-[600px] md:h-[380px]" onclick="void(0)"></div>
 
 
               <!-- TOP BAR -->
@@ -1407,24 +1407,29 @@ document.addEventListener("DOMContentLoaded", async () => {
 function smileNext() { smileGoTo(smileIndex + 1); }
 function smilePrev() { smileGoTo(smileIndex - 1); }
 
-// ── Swipe touch (mobile) ──────────────────────────────
+// ── Swipe touch (mobile / iOS) ───────────────────────
 (function () {
   const el = document.getElementById("smileSlides");
   if (!el) return;
 
   let startX = 0;
   let startY = 0;
+  let currentX = 0;
 
   el.addEventListener("touchstart", (e) => {
-    startX = e.touches[0].clientX;
-    startY = e.touches[0].clientY;
+    startX  = e.touches[0].clientX;
+    startY  = e.touches[0].clientY;
+    currentX = startX;
+  }, { passive: true });
+
+  el.addEventListener("touchmove", (e) => {
+    currentX = e.touches[0].clientX;
   }, { passive: true });
 
   el.addEventListener("touchend", (e) => {
-    const dx = e.changedTouches[0].clientX - startX;
+    const dx = currentX - startX;
     const dy = e.changedTouches[0].clientY - startY;
 
-    // Solo actuar si fue más horizontal que vertical (para no interferir con el scroll)
     if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
 
     dx < 0 ? smileNext() : smilePrev();
