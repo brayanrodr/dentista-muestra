@@ -26,6 +26,15 @@
 
      .fade-left { opacity: 0; transform: translate(-18px, 12px); transition: all .45s ease; }
     .fade-left.visible { opacity: 1; transform: translate(0); }
+
+    @keyframes nudge {
+  0%, 100% { transform: translateX(0); }
+  40%       { transform: translateX(4px); }
+  60%       { transform: translateX(2px); }
+}
+.arrow-nudge {
+  animation: nudge 1.8s ease-in-out infinite;
+}
  
 
     
@@ -438,7 +447,7 @@
                 <div class="flex-1">
                     <div class="flex items-center justify-between gap-3">
                         <h3 class="font-semibold text-lg text-slate-900">Ver todos los servicios</h3>
-                        <i class="fa-solid fa-arrow-right text-slate-400 group-hover:text-slate-700 transition"></i>
+                        <i class="fa-solid fa-arrow-right text-slate-400 group-hover:text-slate-700 transition arrow-nudge"></i>
                     </div>
                     <p class="text-sm text-slate-600">
                         Conocé el listado completo de tratamientos y opciones disponibles.
