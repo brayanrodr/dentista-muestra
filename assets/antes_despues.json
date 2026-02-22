@@ -28,10 +28,10 @@
   },
     {
         "iconClass": "fa-solid fa-tooth",
-        "title": "Tratamiento Colmillo",
-        "subtitle": "Mejora en la posición del colmillo y salud de la encia",
-        "description": "Ejemplo de caso de tratamiento de colmillo con mejora en la posición dental.",
-        "tags": ["Colmillo", "Tratamiento", "Dental"],
+        "title": "Restauración de lesión cervical",
+        "subtitle": "Reconstrucción estética y funcional",
+        "description": "Caso de restauración en zona cervical para recuperar forma, sensibilidad y estética dental.",
+        "tags": ["Lesión cervical", "Resina", "Reconstrucción"],
         "beforeImg": "assets/antes_despues/colmillo_antes.jpeg",
         "afterImg": "assets/antes_despues/colmillo_despues.jpeg"
     }
