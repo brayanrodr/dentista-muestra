@@ -22,10 +22,14 @@ My goals were:
 
 ## Screenshots
 
-<p>
-  <img src="screenshots/yarza-escritorio.png" alt="Desktop view" width="620">
-  <img src="screenshots/yarza-celular.jpg" alt="Mobile view" width="200">
-</p>
-<p>
-  <img src="screenshots/yarza-servicios.png" alt="Services section" width="620">
-</p>
+### Home page — desktop
+
+<img src="screenshots/yarza-escritorio.png" alt="Home page on desktop" width="100%">
+
+### Home page — mobile
+
+<img src="screenshots/yarza-celular.jpg" alt="Home page on mobile" width="280">
+
+### Example of another section: Services
+
+<img src="screenshots/yarza-servicios.png" alt="Services section" width="100%">
